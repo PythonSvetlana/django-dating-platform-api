@@ -16,7 +16,7 @@ REST API для платформы знакомств на базе Django и Dj
 
 1. **Клонируйте репозиторий и перейдите в папку проекта:**
    ```bash
-   git clone <url-вашего-репозитория>
+   git clone https://github.com/PythonSvetlana/django-dating-platform-api.git
    cd <папка-проекта>
    ```
 
